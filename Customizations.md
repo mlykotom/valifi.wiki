@@ -39,7 +39,7 @@ public class MyValiFieldCaptcha extends ValiFieldText {
 		addCustomValidator("Captcha must be correct", new PropertyValidator<String>() {
 			@Override
 			public boolean isValid(@Nullable String value) {
-                                // custom validation rule
+				// custom validation rule
 				return "captcha".equals(value);
 			}
 		});
