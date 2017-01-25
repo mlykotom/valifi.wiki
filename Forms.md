@@ -13,3 +13,6 @@ And then instead of checking fields, just check form
 	android:enabled="@{viewModel.form.isValid}"
 	android:text="Submit" />
 ```
+
+This will ensure that all of specified fields must be valid in order to enable the submit button.
+
