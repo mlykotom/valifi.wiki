@@ -6,13 +6,13 @@ Library provides simple configuration in your application class.
 public class MyApplication extends Application {
     @Override
     public void onCreate() {
-    ValiFi.install(this, 
+      ValiFi.install(this, 
         new ValiFi.Builder()
             .setErrorResource(ValiFi.Builder.ERROR_RES_EMAIL, R.string.my_custom_email_error)
             .setPattern(ValiFi.Builder.PATTERN_EMAIL, Patterns.EMAIL_ADDRESS)
             .setErrorDelay(1000)
             .build()
-    );
+      );
     }
 }
 ```
