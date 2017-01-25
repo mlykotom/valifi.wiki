@@ -1,7 +1,19 @@
 There are lots of ways how to tweak library to work your way!
 
 ## Predefined validators
- TODO
+### Base
+* addVerifyFieldValidator
+* addCustomValidator
+
+### ValiFieldText
+* addExactLengthValidator
+* addMaxLengthValidator
+* addMinLengthValidator
+* addNotEmptyValidator
+* addPaternValidator
+* addRangeLengthValidator
+
+(more coming in future versions 👍 )
 
 ## Own validators
 If you want to use your custom validator, just create a field and add custom validator:
