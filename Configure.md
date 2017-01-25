@@ -19,6 +19,7 @@ public class MyApplication extends Application {
 
 ## Options
 You may set error resource or patterns for field types.
+All of these parameters are applied for all fields in whole application.
 
 Available error resources:
 * ERROR_RES_NOT_EMPTY
@@ -31,7 +32,6 @@ Available error resources:
 * ERROR_RES_USERNAME
 * ERROR_RES_PASSWORD
 * ERROR_RES_YEARS_OLDER_THAN
-
 
 Available patterns:
 * PATTERN_EMAIL
