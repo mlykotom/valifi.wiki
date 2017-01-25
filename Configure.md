@@ -2,7 +2,7 @@ It's obvious that you may want to use different error resources than defaults or
 
 Library provides simple configuration in your application class.
 
-```
+```java
 public class MyApplication extends Application {
     @Override
     public void onCreate() {
