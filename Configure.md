@@ -16,3 +16,25 @@ public class MyApplication extends Application {
     }
 }
 ```
+
+## Options
+You may set error resource or patterns for field types.
+
+Available error resources:
+* ERROR_RES_NOT_EMPTY
+* ERROR_RES_LENGTH_MIN
+* ERROR_RES_LENGTH_MAX
+* ERROR_RES_LENGTH_RANGE
+* ERROR_RES_LENGTH_EXACT
+* ERROR_RES_EMAIL
+* ERROR_RES_PHONE
+* ERROR_RES_USERNAME
+* ERROR_RES_PASSWORD
+* ERROR_RES_YEARS_OLDER_THAN
+
+
+Available patterns:
+* PATTERN_EMAIL
+* PATTERN_PHONE
+* PATTERN_PASSWORD
+* PATTERN_USERNAME
