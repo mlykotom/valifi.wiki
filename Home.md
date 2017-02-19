@@ -4,3 +4,4 @@ Welcome to the ValiFi wiki!
 * [Configure](https://github.com/mlykotom/valifi/wiki/Configure)
 * [Customizations](https://github.com/mlykotom/valifi/wiki/Customizations)
 * [Forms](https://github.com/mlykotom/valifi/wiki/Forms)
+* [Manual validation](https://github.com/mlykotom/valifi/wiki/Manual-Validation)
