@@ -10,7 +10,7 @@ Also there was added checking progress of the validation, which may be used for 
 boolean isInProgress() {
   return mInProgress;
 }
-
+```
 
 Example:
 ```java
