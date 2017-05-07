@@ -5,3 +5,5 @@ Welcome to the ValiFi wiki!
 * [Customizations](https://github.com/mlykotom/valifi/wiki/Customizations)
 * [Forms](https://github.com/mlykotom/valifi/wiki/Forms)
 * [Manual validation](https://github.com/mlykotom/valifi/wiki/Manual-Validation)
+* [Asynchronous validation](https://github.com/mlykotom/valifi/wiki/Asynchronous-validation)
+* [Credit Cards](https://github.com/mlykotom/valifi/wiki/Credit-cards)
