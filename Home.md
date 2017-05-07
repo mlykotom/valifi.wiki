@@ -7,3 +7,4 @@ Welcome to the ValiFi wiki!
 * [Manual validation](https://github.com/mlykotom/valifi/wiki/Manual-Validation)
 * [Asynchronous validation](https://github.com/mlykotom/valifi/wiki/Asynchronous-validation)
 * [Credit Cards](https://github.com/mlykotom/valifi/wiki/Credit-cards)
+* [Numbers](https://github.com/mlykotom/valifi/wiki/Numbers)
