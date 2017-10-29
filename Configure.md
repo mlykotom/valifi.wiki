@@ -1,4 +1,4 @@
-It's obvious that you may want to use different error resources than defaults or even that you want to validate known fields differently.
+If you want to use different error resources than defaults or even that you want to validate known fields differently, there are many options, how to configure ValiFi.
 
 Library provides simple configuration in your application class.
 
